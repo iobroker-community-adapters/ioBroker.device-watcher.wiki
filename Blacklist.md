@@ -1,1 +1,0 @@
-Here I Will explain how to use the blacklist correctly.
