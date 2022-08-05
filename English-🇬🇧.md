@@ -1,0 +1,1 @@
+Here is the English version of the wiki for the adapter Device-Watcher
